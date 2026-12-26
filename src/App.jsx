@@ -4,7 +4,7 @@ import { cards } from "./data/data";
 
 export default function App() {
   const [openedItems, setOpenedItems] = useState([]);
-  const finishedItems = ["5"];
+  const finishedItems = ['5'];
   const [flipsCount, setFlipsCount] = useState(0);
 
 
