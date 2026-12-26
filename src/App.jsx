@@ -7,6 +7,8 @@ export default function App() {
   const finishedItems = ["5"];
   const [flipsCount, setFlipsCount] = useState(0);
 
+
+  // Додаємо функцію з умовою для обробки кліку на картку
   const handleCardClick = (id) => {
     if (openedItems.includes(id)) {
       return;
